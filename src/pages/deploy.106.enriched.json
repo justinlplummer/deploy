@@ -1,0 +1,13 @@
+{
+  "id": 106,
+  "name": "Dragonfire Amulet",
+  "type": "Amulet",
+  "stats": "Fire Resistance +50%",
+  "back_story": "Forged in the heart of a volcano and imbued with the essence of a slumbering dragon, the Dragonfire Amulet offers unparalleled protection against the fiery breath of dragons and the scorching heat of volcanic landscapes. Rumored to have been crafted by a forgotten order of fire mages, this amulet is a potent artifact for any adventurer venturing into dangerous, fire-ridden territories. Its pulsating warmth is said to bring comfort even in the coldest of nights, a testament to the dragon's lingering power.",
+  "required_level": 25,
+  "pros_and_cons": [
+    "Provides 50% Fire Resistance, significantly mitigating fire damage.",
+    "Offers no additional defensive or offensive stats outside of fire resistance."
+  ],
+  "slug": "dragonfire-amulet"
+}

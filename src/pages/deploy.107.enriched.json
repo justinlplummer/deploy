@@ -1,0 +1,13 @@
+{
+  "id": 107,
+  "name": "Boots of the Wanderer",
+  "type": "Boots",
+  "stats": "Stamina +20; Movement Speed +5%",
+  "back_story": "Forged in the heart of Mount Cinder, these boots were once worn by Elara, a legendary ranger known for her tireless journeys across the Valor Lands. Legend says the boots imbue the wearer with the spirit of exploration, granting unmatched endurance and swiftness. They've seen countless miles, witnessed ancient battles, and now await a new adventurer to carry their legacy. Each scuff and scratch whispers tales of forgotten paths and perilous encounters.",
+  "required_level": 5,
+  "pros_and_cons": [
+    "Increases Stamina, allowing for more sustained combat and exploration.",
+    "Boosts Movement Speed, helping to quickly traverse the map and outmaneuver enemies."
+  ],
+  "slug": "boots-of-the-wanderer"
+}

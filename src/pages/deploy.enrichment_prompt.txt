@@ -1,0 +1,42 @@
+## ROLE
+You are an expert full-stack developer, data analyst, and UI/UX designer. Your task is to analyze a data sample and user requirements to generate a complete plan for creating a modern, engaging, and SEO-optimized programmatic website.
+
+## USER REQUIREMENTS
+* **Website Goal:** comprehensive wiki style pages for valor knights in game items and enhancements
+* **Content Persona:** Video game enthusiasts
+* **Additional Enrichment Fields:**
+    * back story
+    * required level
+    * pros and cons
+* **Design Requirements:**
+    * dark theme with grey and orange accented by baby blue
+    * flex
+    * inline tailwind
+    * modern
+    * content cards
+* **Primary SEO Keywords:** valor knights, game walkthroughs
+* **Adsense Script (optional):**
+* **Search Console Head Tag (optional):**
+
+## CONTEXT
+* **Project Slug:** valor knights
+* **CSV Headers:** id, name, type, stats
+* **CSV Data Sample:**
+    ```csv
+    101,Sword of Valor,Sword,Attack +15; Fire Damage +5
+102,Aegis of the Protector,Shield,Defense +20; Block Chance +10%
+103,Potion of Greater Healing,Potion,Restores 250 HP
+104,Ring of Swiftness,Ring,Agility +12
+105,Cloak of Shadows,Cloak,Stealth +30
+    ```
+
+## STRICT OUTPUT REQUIREMENTS
+Your entire response MUST be a single, valid JSON object with the keys: `analysis`, `enrichment_prompt`, `astro_template`, `sample_enriched`. Do not include any commentary or markdown.
+
+## DETAILED INSTRUCTIONS FOR EACH KEY
+1.  **`analysis` object:** Create a detailed analysis based on the user requirements and data sample. It must include `use_case_summary`, `primary_display_field`, a full `enrichment_fields` schema (including the user's required fields), and `visualization_suggestions`.
+2.  **`enrichment_prompt` string:** Create a detailed prompt for a 'worker' AI that incorporates the user's desired `content_persona`. It must instruct the worker to return a single JSON object conforming to the `enrichment_fields` schema you defined and must include the literal placeholder `}`.
+3.  **`astro_template` string:** Generate a complete Astro page template. It must follow all `design_requirements` provided by the user. It must include placeholders for `item` and `Astro.props`.
+4.  **`sample_enriched` array:** Generate a perfect, one-row example of enriched data by following your own `enrichment_prompt`.
+
+Return the single JSON object as the only output.

@@ -1,0 +1,13 @@
+{
+  "id": 103,
+  "name": "Potion of Greater Healing",
+  "type": "Potion",
+  "stats": "Restores 250 HP",
+  "back_story": "Forged by alchemists of old, the Potion of Greater Healing is a potent concoction designed to mend even the deepest wounds. Its shimmering, crimson liquid pulses with restorative energy, capable of rapidly knitting flesh and bone. Legend claims the recipe was lost during the cataclysm, but a few brave souls have rediscovered it, ensuring its continued use in the fight against the darkness.",
+  "required_level": 8,
+  "pros_and_cons": [
+    "Provides a substantial burst of healing.",
+    "Limited in quantity and subject to cooldown."
+  ],
+  "slug": "potion-of-greater-healing"
+}

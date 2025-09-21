@@ -1,0 +1,13 @@
+{
+  "id": 109,
+  "name": "Frostfang Dagger",
+  "type": "Dagger",
+  "stats": "Attack +8; Ice Damage +10",
+  "back_story": "Forged in the heart of the Glacial Peaks, the Frostfang Dagger is said to channel the very essence of winter. Its icy blade allows for swift and deadly strikes, leaving enemies chilled to the bone. Legends speak of its creation by the ancient Frost Giants, who infused it with their power to command the elements. The dagger's chilling effect can slow down your enemies, making them vulnerable to follow-up attacks. Few survive its icy embrace.",
+  "required_level": 7,
+  "pros_and_cons": [
+    "High Ice Damage output.",
+    "Lower attack speed compared to other daggers."
+  ],
+  "slug": "frostfang-dagger"
+}

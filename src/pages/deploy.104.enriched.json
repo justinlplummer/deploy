@@ -1,0 +1,13 @@
+{
+  "id": 104,
+  "name": "Ring of Swiftness",
+  "type": "Ring",
+  "stats": "Agility +12",
+  "back_story": "Forged in the heart of Mount Cinder, the Ring of Swiftness was said to have been blessed by the wind spirits. Legend has it that those who wear it can move like the wind, dodging blows and striking with unmatched speed. Many adventurers have sought this ring, hoping to gain its elusive power and leave their enemies in the dust. Some say the ring's true potential is only unlocked in times of dire need.",
+  "required_level": 8,
+  "pros_and_cons": [
+    "Significantly increases Agility, making you faster and more evasive.",
+    "Offers no defensive bonuses, leaving you vulnerable to heavy attacks."
+  ],
+  "slug": "ring-of-swiftness"
+}

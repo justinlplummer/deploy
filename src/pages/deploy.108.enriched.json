@@ -1,0 +1,13 @@
+{
+  "id": 108,
+  "name": "Elixir of Strength",
+  "type": "Elixir",
+  "stats": "Strength +10 for 5 minutes",
+  "back_story": "Forged in the heart of a dying star, the Elixir of Strength is a potent concoction rumored to grant the imbiber the raw power of celestial bodies. Legend has it that only those deemed worthy by the cosmos can truly harness its might. Warriors often consume this elixir before entering perilous trials, hoping to overcome insurmountable odds and achieve glorious victory. Its effects, while fleeting, are undeniably transformative, imbuing the drinker with unmatched physical prowess.",
+  "required_level": 5,
+  "pros_and_cons": [
+    "Grants a significant Strength boost for a limited time, making it ideal for burst damage and overcoming difficult encounters.",
+    "The effect is temporary, requiring precise timing and strategic use. This is also expensive to craft."
+  ],
+  "slug": "elixir-of-strength"
+}

@@ -1,0 +1,13 @@
+{
+  "id": 110,
+  "name": "Helm of Insight",
+  "type": "Helmet",
+  "stats": "Wisdom +15",
+  "back_story": "Forged in the heart of the Sunken City, the Helm of Insight was said to have been worn by the ancient Oracle, Lyra. The helm amplifies the wearer's mental acuity and grants glimpses into the future, though these visions are often cryptic and open to interpretation. Legend says those who truly master the helm can decipher the threads of fate itself. However, its power comes at a cost; prolonged use can lead to mental fatigue and detachment from the present.",
+  "required_level": 10,
+  "pros_and_cons": [
+    "Increases Wisdom, boosting magical power and spell resistance.",
+    "Reduces maximum Stamina, requiring players to manage their resources carefully."
+  ],
+  "slug": "helm-of-insight"
+}

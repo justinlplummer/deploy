@@ -1,22 +1,73 @@
 ---
-const { params, props } = Astro;
-const data = props.data || {};
-
+const { item } = Astro.props;
+const seoTitle = `${item.name} - Valor Knights Wiki`;
+const seoDescription = `Learn all about ${item.name} in Valor Knights, including stats, backstory, pros and cons.`;
+export const prerender = true;
 export async function getStaticPaths() {
-  return [
-    { params: { slug: 'sample' } }
-  ];
+  const modules = import.meta.glob('./*.enriched.json', { eager: true });
+  let items = Object.values(modules)
+    .map((m) => (m && m.default) ? m.default : m)
+    .filter((m) => m && typeof m === 'object' && !m.error);
+  // Limit preview builds to a small sample when PREVIEW_MODE env var is true
+  const isPreview = import.meta.env.PREVIEW_MODE === 'true' || import.meta.env.PREVIEW_MODE === true;
+  if (isPreview) { items = items.slice(0, 5); }
+  const toSlug = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
+  return items.map((item, idx) => {
+    if (Array.isArray(item.pros) && Array.isArray(item.cons) && !Array.isArray(item.pros_and_cons)) {
+      try {
+        item.pros_and_cons = [
+          ...item.pros.map((p) => `Pro: ${p}`),
+          ...item.cons.map((c) => `Con: ${c}`),
+        ];
+      } catch {}
+    }
+    const baseSlug = (item && item.slug) ? toSlug(item.slug) : '';
+    const base = (item && (item.name || item.title)) || `item-${idx}`;
+    const idPart = item && (item.id !== undefined && item.id !== null) ? `-${item.id}` : '';
+    const fallback = toSlug(base) + idPart;
+    const slugVal = (baseSlug && baseSlug.length ? baseSlug : fallback) || `item-${idx}`;
+    return { params: { slug: slugVal }, props: { item } };
+  });
 }
+
 ---
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
-    <!-- ADSENSE_PLACEHOLDER -->
-    <title>{data.title ?? params.slug}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{seoTitle}</title>
+    <meta name="description" content={seoDescription} />
+    <meta name="keywords" content={`valor knights, game walkthroughs, ${item.name}, ${item.type}`} />
+    <meta name="author" content="Valor Knights Wiki" />
+    <!-- Tailwind via CDN for preview styling; replace with project styles in production -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    {/* Search Console Head Tag (optional) */}
   </head>
-  <body>
-    <h1>{data.title ?? params.slug}</h1>
-    <pre>{JSON.stringify(data, null, 2)}</pre>
-  </body>
-</html>
+  <body class="bg-gray-800 min-h-screen text-gray-200">
+    <div class="bg-gray-800 min-h-screen flex flex-col items-center py-8">
+  <header class="container mx-auto px-4 mb-8">
+    <h1 class="text-4xl font-bold text-orange-400">{item.name}</h1>
+    <p class="text-gray-300">{item.type}</p>
+  </header>
+
+  <main class="container mx-auto px-4">
+    <div class="bg-gray-700 rounded-lg shadow-lg overflow-hidden w-full max-w-3xl">
+      <div class="p-6">
+        <h2 class="text-2xl font-semibold text-babyblue-300 mb-4">Backstory</h2>
+        <p class="text-gray-200">{item.back_story}</p>
+        <h2 class="text-2xl font-semibold text-babyblue-300 mt-4 mb-2">Stats</h2>
+        <p class="text-gray-200">{item.stats}</p>
+        <h2 class="text-2xl font-semibold text-babyblue-300 mt-4 mb-2">Pros & Cons</h2>
+        <ul class="list-disc list-inside text-gray-200">
+          {item.pros_and_cons.map((p, index) => (
+            <li key={index}>{p}</li>
+          ))}
+        </ul>
+        <p class="text-gray-300 mt-4">Required Level: {item.required_level}</p>
+      </div>
+    </div>
+  </main>
+</div>
+    </body>
+  </html>

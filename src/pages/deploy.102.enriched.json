@@ -1,0 +1,13 @@
+{
+  "id": 102,
+  "name": "Aegis of the Protector",
+  "type": "Shield",
+  "stats": "Defense +20; Block Chance +10%",
+  "back_story": "Forged in the heart of a dying star, the Aegis of the Protector has shielded countless heroes from oblivion. Legends tell of its ability to deflect even the most devastating blows, granting its wielder unparalleled resilience on the battlefield. The shield's surface shimmers with an ethereal glow, a testament to the cosmic energy it contains, ready to be unleashed in defense of the righteous.",
+  "required_level": 15,
+  "pros_and_cons": [
+    "Significantly increases defense, making the wielder more resistant to physical attacks.",
+    "Increases block chance, allowing the wielder to negate a portion of incoming damage."
+  ],
+  "slug": "aegis-of-the-protector"
+}

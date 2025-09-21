@@ -1,0 +1,13 @@
+{
+  "id": 105,
+  "name": "Cloak of Shadows",
+  "type": "Cloak",
+  "stats": "Stealth +30",
+  "back_story": "Forged in the heart of the Whispering Woods, the Cloak of Shadows is said to be woven from the very twilight. Legend claims it was crafted by a reclusive sorcerer who mastered the art of invisibility. The cloak absorbs light, allowing its wearer to blend seamlessly with the darkness, making them a phantom on the battlefield. Though potent, the cloak's magic demands a strong will, and only those with a connection to the shadows can fully harness its power.",
+  "required_level": 15,
+  "pros_and_cons": [
+    "Grants a significant bonus to Stealth, making the wearer harder to detect.",
+    "Provides no defensive bonuses, leaving the wearer vulnerable to direct attacks."
+  ],
+  "slug": "cloak-of-shadows"
+}

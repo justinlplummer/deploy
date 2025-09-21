@@ -1,0 +1,223 @@
+[
+  {
+    "id": "101",
+    "row": {
+      "id": "101",
+      "name": "Sword of Valor",
+      "type": "Sword",
+      "stats": "Attack +15; Fire Damage +5"
+    },
+    "enriched": {
+      "id": 101,
+      "name": "Sword of Valor",
+      "type": "Sword",
+      "stats": "Attack +15; Fire Damage +5",
+      "back_story": "Forged in the heart of a dying star, the Sword of Valor hums with the residual heat of cosmic fire. Legends say it was wielded by the first Valor Knight, who single-handedly defended the realm from the Shadow Blight. The blade is said to channel the wielder's courage, amplifying their strength and igniting their attacks with fiery energy. Its very existence is a testament to unwavering bravery and the eternal fight against darkness.",
+      "required_level": 5,
+      "pros_and_cons": [
+        "Provides a significant boost to base attack damage.",
+        "Inflicts additional fire damage, useful against certain enemy types.",
+        "Requires a moderate level to equip, making it unavailable to early-game players."
+      ],
+      "slug": "sword-of-valor"
+    }
+  },
+  {
+    "id": "102",
+    "row": {
+      "id": "102",
+      "name": "Aegis of the Protector",
+      "type": "Shield",
+      "stats": "Defense +20; Block Chance +10%"
+    },
+    "enriched": {
+      "id": 102,
+      "name": "Aegis of the Protector",
+      "type": "Shield",
+      "stats": "Defense +20; Block Chance +10%",
+      "back_story": "Forged in the heart of a dying star, the Aegis of the Protector has shielded countless heroes from oblivion. Legends tell of its ability to deflect even the most devastating blows, granting its wielder unparalleled resilience on the battlefield. The shield's surface shimmers with an ethereal glow, a testament to the cosmic energy it contains, ready to be unleashed in defense of the righteous.",
+      "required_level": 15,
+      "pros_and_cons": [
+        "Significantly increases defense, making the wielder more resistant to physical attacks.",
+        "Increases block chance, allowing the wielder to negate a portion of incoming damage."
+      ],
+      "slug": "aegis-of-the-protector"
+    }
+  },
+  {
+    "id": "103",
+    "row": {
+      "id": "103",
+      "name": "Potion of Greater Healing",
+      "type": "Potion",
+      "stats": "Restores 250 HP"
+    },
+    "enriched": {
+      "id": 103,
+      "name": "Potion of Greater Healing",
+      "type": "Potion",
+      "stats": "Restores 250 HP",
+      "back_story": "Forged by alchemists of old, the Potion of Greater Healing is a potent concoction designed to mend even the deepest wounds. Its shimmering, crimson liquid pulses with restorative energy, capable of rapidly knitting flesh and bone. Legend claims the recipe was lost during the cataclysm, but a few brave souls have rediscovered it, ensuring its continued use in the fight against the darkness.",
+      "required_level": 8,
+      "pros_and_cons": [
+        "Provides a substantial burst of healing.",
+        "Limited in quantity and subject to cooldown."
+      ],
+      "slug": "potion-of-greater-healing"
+    }
+  },
+  {
+    "id": "104",
+    "row": {
+      "id": "104",
+      "name": "Ring of Swiftness",
+      "type": "Ring",
+      "stats": "Agility +12"
+    },
+    "enriched": {
+      "id": 104,
+      "name": "Ring of Swiftness",
+      "type": "Ring",
+      "stats": "Agility +12",
+      "back_story": "Forged in the heart of Mount Cinder, the Ring of Swiftness was said to have been blessed by the wind spirits. Legend has it that those who wear it can move like the wind, dodging blows and striking with unmatched speed. Many adventurers have sought this ring, hoping to gain its elusive power and leave their enemies in the dust. Some say the ring's true potential is only unlocked in times of dire need.",
+      "required_level": 8,
+      "pros_and_cons": [
+        "Significantly increases Agility, making you faster and more evasive.",
+        "Offers no defensive bonuses, leaving you vulnerable to heavy attacks."
+      ],
+      "slug": "ring-of-swiftness"
+    }
+  },
+  {
+    "id": "105",
+    "row": {
+      "id": "105",
+      "name": "Cloak of Shadows",
+      "type": "Cloak",
+      "stats": "Stealth +30"
+    },
+    "enriched": {
+      "id": 105,
+      "name": "Cloak of Shadows",
+      "type": "Cloak",
+      "stats": "Stealth +30",
+      "back_story": "Forged in the heart of the Whispering Woods, the Cloak of Shadows is said to be woven from the very twilight. Legend claims it was crafted by a reclusive sorcerer who mastered the art of invisibility. The cloak absorbs light, allowing its wearer to blend seamlessly with the darkness, making them a phantom on the battlefield. Though potent, the cloak's magic demands a strong will, and only those with a connection to the shadows can fully harness its power.",
+      "required_level": 15,
+      "pros_and_cons": [
+        "Grants a significant bonus to Stealth, making the wearer harder to detect.",
+        "Provides no defensive bonuses, leaving the wearer vulnerable to direct attacks."
+      ],
+      "slug": "cloak-of-shadows"
+    }
+  },
+  {
+    "id": "106",
+    "row": {
+      "id": "106",
+      "name": "Dragonfire Amulet",
+      "type": "Amulet",
+      "stats": "Fire Resistance +50%"
+    },
+    "enriched": {
+      "id": 106,
+      "name": "Dragonfire Amulet",
+      "type": "Amulet",
+      "stats": "Fire Resistance +50%",
+      "back_story": "Forged in the heart of a volcano and imbued with the essence of a slumbering dragon, the Dragonfire Amulet offers unparalleled protection against the fiery breath of dragons and the scorching heat of volcanic landscapes. Rumored to have been crafted by a forgotten order of fire mages, this amulet is a potent artifact for any adventurer venturing into dangerous, fire-ridden territories. Its pulsating warmth is said to bring comfort even in the coldest of nights, a testament to the dragon's lingering power.",
+      "required_level": 25,
+      "pros_and_cons": [
+        "Provides 50% Fire Resistance, significantly mitigating fire damage.",
+        "Offers no additional defensive or offensive stats outside of fire resistance."
+      ],
+      "slug": "dragonfire-amulet"
+    }
+  },
+  {
+    "id": "107",
+    "row": {
+      "id": "107",
+      "name": "Boots of the Wanderer",
+      "type": "Boots",
+      "stats": "Stamina +20; Movement Speed +5%"
+    },
+    "enriched": {
+      "id": 107,
+      "name": "Boots of the Wanderer",
+      "type": "Boots",
+      "stats": "Stamina +20; Movement Speed +5%",
+      "back_story": "Forged in the heart of Mount Cinder, these boots were once worn by Elara, a legendary ranger known for her tireless journeys across the Valor Lands. Legend says the boots imbue the wearer with the spirit of exploration, granting unmatched endurance and swiftness. They've seen countless miles, witnessed ancient battles, and now await a new adventurer to carry their legacy. Each scuff and scratch whispers tales of forgotten paths and perilous encounters.",
+      "required_level": 5,
+      "pros_and_cons": [
+        "Increases Stamina, allowing for more sustained combat and exploration.",
+        "Boosts Movement Speed, helping to quickly traverse the map and outmaneuver enemies."
+      ],
+      "slug": "boots-of-the-wanderer"
+    }
+  },
+  {
+    "id": "108",
+    "row": {
+      "id": "108",
+      "name": "Elixir of Strength",
+      "type": "Elixir",
+      "stats": "Strength +10 for 5 minutes"
+    },
+    "enriched": {
+      "id": 108,
+      "name": "Elixir of Strength",
+      "type": "Elixir",
+      "stats": "Strength +10 for 5 minutes",
+      "back_story": "Forged in the heart of a dying star, the Elixir of Strength is a potent concoction rumored to grant the imbiber the raw power of celestial bodies. Legend has it that only those deemed worthy by the cosmos can truly harness its might. Warriors often consume this elixir before entering perilous trials, hoping to overcome insurmountable odds and achieve glorious victory. Its effects, while fleeting, are undeniably transformative, imbuing the drinker with unmatched physical prowess.",
+      "required_level": 5,
+      "pros_and_cons": [
+        "Grants a significant Strength boost for a limited time, making it ideal for burst damage and overcoming difficult encounters.",
+        "The effect is temporary, requiring precise timing and strategic use. This is also expensive to craft."
+      ],
+      "slug": "elixir-of-strength"
+    }
+  },
+  {
+    "id": "109",
+    "row": {
+      "id": "109",
+      "name": "Frostfang Dagger",
+      "type": "Dagger",
+      "stats": "Attack +8; Ice Damage +10"
+    },
+    "enriched": {
+      "id": 109,
+      "name": "Frostfang Dagger",
+      "type": "Dagger",
+      "stats": "Attack +8; Ice Damage +10",
+      "back_story": "Forged in the heart of the Glacial Peaks, the Frostfang Dagger is said to channel the very essence of winter. Its icy blade allows for swift and deadly strikes, leaving enemies chilled to the bone. Legends speak of its creation by the ancient Frost Giants, who infused it with their power to command the elements. The dagger's chilling effect can slow down your enemies, making them vulnerable to follow-up attacks. Few survive its icy embrace.",
+      "required_level": 7,
+      "pros_and_cons": [
+        "High Ice Damage output.",
+        "Lower attack speed compared to other daggers."
+      ],
+      "slug": "frostfang-dagger"
+    }
+  },
+  {
+    "id": "110",
+    "row": {
+      "id": "110",
+      "name": "Helm of Insight",
+      "type": "Helmet",
+      "stats": "Wisdom +15"
+    },
+    "enriched": {
+      "id": 110,
+      "name": "Helm of Insight",
+      "type": "Helmet",
+      "stats": "Wisdom +15",
+      "back_story": "Forged in the heart of the Sunken City, the Helm of Insight was said to have been worn by the ancient Oracle, Lyra. The helm amplifies the wearer's mental acuity and grants glimpses into the future, though these visions are often cryptic and open to interpretation. Legend says those who truly master the helm can decipher the threads of fate itself. However, its power comes at a cost; prolonged use can lead to mental fatigue and detachment from the present.",
+      "required_level": 10,
+      "pros_and_cons": [
+        "Increases Wisdom, boosting magical power and spell resistance.",
+        "Reduces maximum Stamina, requiring players to manage their resources carefully."
+      ],
+      "slug": "helm-of-insight"
+    }
+  }
+]
